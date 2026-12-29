@@ -30,4 +30,4 @@
 ---
 
 ## 🎨 Credits / Créditos
-- **Art, Character Design & JSON:** [AngeloMichel-FNF-Revival](https://github.com)
+- **Art, Character Design & JSON:** [AngeloMichel-FNF-Revival](https://github.com/AngeloMichel-FNF-Revival)
